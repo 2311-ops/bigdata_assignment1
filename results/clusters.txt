@@ -1,0 +1,5 @@
+K-Means cluster summary:
+- Cluster 0: 265 samples | centroid z-scores -> score=-0.61, members=-0.21, favorites=-0.26, popularity=-0.20, episodes=-0.13
+- Cluster 1: 30 samples | centroid z-scores -> score=1.13, members=2.79, favorites=3.08, popularity=-0.78, episodes=1.12
+- Cluster 2: 62 samples | centroid z-scores -> score=-0.34, members=-0.81, favorites=-0.46, popularity=2.14, episodes=0.13
+- Cluster 3: 137 samples | centroid z-scores -> score=1.09, members=0.15, favorites=0.03, popularity=-0.41, episodes=-0.04

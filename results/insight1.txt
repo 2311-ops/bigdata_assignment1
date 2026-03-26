@@ -1,0 +1,11 @@
+Top 10 genres by title count:
+- Action: 184 titles (37.2% of dataset)
+- Drama: 183 titles (37.0% of dataset)
+- Adventure: 123 titles (24.9% of dataset)
+- Fantasy: 111 titles (22.5% of dataset)
+- Comedy: 110 titles (22.3% of dataset)
+- Supernatural: 81 titles (16.4% of dataset)
+- Romance: 78 titles (15.8% of dataset)
+- Sci-Fi: 76 titles (15.4% of dataset)
+- Mystery: 73 titles (14.8% of dataset)
+- Suspense: 55 titles (11.1% of dataset)

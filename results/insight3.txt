@@ -1,0 +1,40 @@
+NLP model performance:
+- TF-IDF features: 500
+- Labels used: 10
+- Micro F1: 0.574
+- Macro F1: 0.550
+- Hamming loss: 0.168
+
+Best predicted genres:
+- Supernatural: F1=0.769
+- Fantasy: F1=0.652
+- Adventure: F1=0.618
+- Sci-Fi: F1=0.600
+- Action: F1=0.594
+
+Hardest predicted genres:
+- Suspense: F1=0.267
+- Mystery: F1=0.435
+- Comedy: F1=0.471
+- Romance: F1=0.516
+- Drama: F1=0.579
+
+Per-genre classification report:
+              precision    recall  f1-score   support
+
+      Action       0.66      0.54      0.59        35
+   Adventure       0.68      0.57      0.62        30
+      Comedy       0.50      0.44      0.47        18
+       Drama       0.59      0.56      0.58        39
+     Fantasy       0.75      0.58      0.65        26
+     Mystery       0.56      0.36      0.43        14
+     Romance       0.53      0.50      0.52        16
+      Sci-Fi       0.60      0.60      0.60        10
+Supernatural       0.67      0.91      0.77        11
+    Suspense       0.40      0.20      0.27        10
+
+   micro avg       0.62      0.54      0.57       209
+   macro avg       0.59      0.53      0.55       209
+weighted avg       0.62      0.54      0.57       209
+ samples avg       0.54      0.53      0.52       209
+

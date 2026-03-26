@@ -1,0 +1,14 @@
+Average score by genre:
+- Gourmet: average score 8.59 across 1 titles
+- Avant Garde: average score 8.50 across 3 titles
+- Sci-Fi: average score 8.48 across 76 titles
+- Drama: average score 8.47 across 183 titles
+- Suspense: average score 8.47 across 55 titles
+- Award Winning: average score 8.47 across 46 titles
+- Action: average score 8.45 across 184 titles
+- Supernatural: average score 8.45 across 81 titles
+- Mystery: average score 8.43 across 73 titles
+- Slice of Life: average score 8.42 across 34 titles
+
+Highest average score: Gourmet (8.59)
+Lowest average score: Boys Love (8.31)
